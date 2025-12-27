@@ -1,0 +1,16 @@
+train: '/content/drive/MyDrive/image_classification_project/Appro_Project_1(image_classification)/train/images'
+val: '/content/drive/MyDrive/image_classification_project/Appro_Project_1(image_classification)/val/images'
+nc: 10
+names:
+  [
+    'grapes',
+    'guava',
+    'jujube',
+    'pomegranate',
+    'bellpepper',
+    'strawberry',
+    'mango',
+    'banana',
+    'apple',
+    'orange',
+  ]
